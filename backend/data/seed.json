@@ -1,0 +1,2450 @@
+{
+  "brand": {
+    "name": "Kaapi Kulture",
+    "handle": "@kaapikulture",
+    "description": "Indian D2C specialty coffee brand roasting estate coffees from Chikmagalur, Coorg and Attikan in Bengaluru.",
+    "manager": "Ananya"
+  },
+  "posts": [
+    {
+      "id": "P01",
+      "datetime": "2026-11-16T09:00:00+05:30",
+      "format": "static",
+      "topic": "offers",
+      "caption": "FLAT 20% off sitewide this weekend. Code KAAPI20.",
+      "likes": 89,
+      "comments_count": 3,
+      "shares": 5,
+      "saves": 9,
+      "reach": 1182
+    },
+    {
+      "id": "P02",
+      "datetime": "2026-11-16T19:00:00+05:30",
+      "format": "carousel",
+      "topic": "coffee origin",
+      "caption": "Chikmagalur: where Indian coffee began, with 7 smuggled seeds in 1670.",
+      "likes": 569,
+      "comments_count": 20,
+      "shares": 29,
+      "saves": 66,
+      "reach": 6439
+    },
+    {
+      "id": "P03",
+      "datetime": "2026-11-17T13:00:00+05:30",
+      "format": "carousel",
+      "topic": "brewing tips",
+      "caption": "Pour-over ratio cheat sheet: 1:16, 94°C, 3 minutes. Swipe for the full guide.",
+      "likes": 627,
+      "comments_count": 22,
+      "shares": 39,
+      "saves": 256,
+      "reach": 7593
+    },
+    {
+      "id": "P04",
+      "datetime": "2026-11-18T09:00:00+05:30",
+      "format": "story",
+      "topic": "brewing tips",
+      "caption": "French press too muddy? It's your grind. Swipe to fix it in 30 seconds.",
+      "likes": 304,
+      "comments_count": 13,
+      "shares": 15,
+      "saves": 149,
+      "reach": 3886
+    },
+    {
+      "id": "P05",
+      "datetime": "2026-11-18T18:00:00+05:30",
+      "format": "static",
+      "topic": "customer stories",
+      "caption": "@sneha.iyer's Sunday filter kaapi ritual made our week.",
+      "likes": 419,
+      "comments_count": 16,
+      "shares": 28,
+      "saves": 45,
+      "reach": 4911
+    },
+    {
+      "id": "P06",
+      "datetime": "2026-11-19T12:00:00+05:30",
+      "format": "story",
+      "topic": "offers",
+      "caption": "Buy 2 get 1 free on all 250g pouches. Today only!",
+      "likes": 102,
+      "comments_count": 3,
+      "shares": 6,
+      "saves": 13,
+      "reach": 1348
+    },
+    {
+      "id": "P07",
+      "datetime": "2026-11-20T19:00:00+05:30",
+      "format": "reel",
+      "topic": "behind-the-scenes",
+      "caption": "5am at the roastery. This is what 12 kg of Attikan Estate sounds like when it hits first crack.",
+      "likes": 1450,
+      "comments_count": 62,
+      "shares": 251,
+      "saves": 198,
+      "reach": 16875
+    },
+    {
+      "id": "P08",
+      "datetime": "2026-11-21T11:00:00+05:30",
+      "format": "story",
+      "topic": "customer stories",
+      "caption": "A Chennai café owner on why she switched to Kaapi Kulture beans.",
+      "likes": 234,
+      "comments_count": 10,
+      "shares": 14,
+      "saves": 31,
+      "reach": 2685
+    },
+    {
+      "id": "P09",
+      "datetime": "2026-11-21T18:00:00+05:30",
+      "format": "carousel",
+      "topic": "brewing tips",
+      "caption": "Moka pot mistakes everyone makes (we made all of them).",
+      "likes": 1077,
+      "comments_count": 41,
+      "shares": 56,
+      "saves": 454,
+      "reach": 14238
+    },
+    {
+      "id": "P10",
+      "datetime": "2026-11-22T10:00:00+05:30",
+      "format": "static",
+      "topic": "coffee origin",
+      "caption": "Shade-grown under pepper vines: why Coorg coffee tastes the way it does.",
+      "likes": 227,
+      "comments_count": 8,
+      "shares": 13,
+      "saves": 28,
+      "reach": 2978
+    },
+    {
+      "id": "P11",
+      "datetime": "2026-11-23T08:00:00+05:30",
+      "format": "static",
+      "topic": "new launch",
+      "caption": "NEW: Coorg Honey Process. Notes of jaggery, red apple and cocoa nib.",
+      "likes": 199,
+      "comments_count": 7,
+      "shares": 12,
+      "saves": 27,
+      "reach": 2549
+    },
+    {
+      "id": "P12",
+      "datetime": "2026-11-23T20:00:00+05:30",
+      "format": "carousel",
+      "topic": "offers",
+      "caption": "Subscribe & save 15% on every monthly delivery.",
+      "likes": 273,
+      "comments_count": 12,
+      "shares": 15,
+      "saves": 29,
+      "reach": 3521
+    },
+    {
+      "id": "P13",
+      "datetime": "2026-11-24T18:00:00+05:30",
+      "format": "reel",
+      "topic": "brewing tips",
+      "caption": "Cold brew at home: 1:8 ratio, 16 hours, zero bitterness.",
+      "likes": 1019,
+      "comments_count": 44,
+      "shares": 67,
+      "saves": 483,
+      "reach": 12048
+    },
+    {
+      "id": "P14",
+      "datetime": "2026-11-25T14:00:00+05:30",
+      "format": "story",
+      "topic": "coffee origin",
+      "caption": "Meet the Attikan Estate farmers who grow our best-seller.",
+      "likes": 211,
+      "comments_count": 7,
+      "shares": 11,
+      "saves": 23,
+      "reach": 2694
+    },
+    {
+      "id": "P15",
+      "datetime": "2026-11-25T20:00:00+05:30",
+      "format": "carousel",
+      "topic": "behind-the-scenes",
+      "caption": "Meet Shankar anna, our head roaster for 14 years. He can tell a roast by smell alone.",
+      "likes": 882,
+      "comments_count": 42,
+      "shares": 166,
+      "saves": 99,
+      "reach": 9901
+    },
+    {
+      "id": "P16",
+      "datetime": "2026-11-26T19:00:00+05:30",
+      "format": "carousel",
+      "topic": "customer stories",
+      "caption": "Your home setups are better than ours. Featuring 5 of our favourites.",
+      "likes": 593,
+      "comments_count": 24,
+      "shares": 32,
+      "saves": 66,
+      "reach": 6692
+    },
+    {
+      "id": "P17",
+      "datetime": "2026-11-27T19:00:00+05:30",
+      "format": "reel",
+      "topic": "behind-the-scenes",
+      "caption": "From green bean to your cup: a day inside our Bengaluru roastery.",
+      "likes": 1258,
+      "comments_count": 55,
+      "shares": 219,
+      "saves": 168,
+      "reach": 15948
+    },
+    {
+      "id": "P18",
+      "datetime": "2026-11-28T13:00:00+05:30",
+      "format": "static",
+      "topic": "offers",
+      "caption": "Free shipping on orders above ₹799 this week.",
+      "likes": 156,
+      "comments_count": 6,
+      "shares": 8,
+      "saves": 16,
+      "reach": 1745
+    },
+    {
+      "id": "P19",
+      "datetime": "2026-11-28T18:00:00+05:30",
+      "format": "reel",
+      "topic": "new launch",
+      "caption": "Monsoon Malabar is BACK. Limited batch, 400 bags only.",
+      "likes": 892,
+      "comments_count": 41,
+      "shares": 46,
+      "saves": 104,
+      "reach": 10568
+    },
+    {
+      "id": "P20",
+      "datetime": "2026-11-29T11:00:00+05:30",
+      "format": "static",
+      "topic": "brewing tips",
+      "caption": "Filter kaapi decoction, the way paati made it. Step-by-step.",
+      "likes": 448,
+      "comments_count": 19,
+      "shares": 29,
+      "saves": 230,
+      "reach": 4981
+    },
+    {
+      "id": "P21",
+      "datetime": "2026-11-30T09:00:00+05:30",
+      "format": "static",
+      "topic": "behind-the-scenes",
+      "caption": "Cupping Friday! The team blind-tastes every new batch before it ships.",
+      "likes": 268,
+      "comments_count": 12,
+      "shares": 44,
+      "saves": 32,
+      "reach": 3130
+    },
+    {
+      "id": "P22",
+      "datetime": "2026-11-30T18:00:00+05:30",
+      "format": "reel",
+      "topic": "customer stories",
+      "caption": "Riya brewed our Chikmagalur Dark for her dad's 60th. Read her story.",
+      "likes": 589,
+      "comments_count": 24,
+      "shares": 40,
+      "saves": 69,
+      "reach": 7687
+    },
+    {
+      "id": "P23",
+      "datetime": "2026-12-01T12:00:00+05:30",
+      "format": "story",
+      "topic": "offers",
+      "caption": "Festive combo: Filter Kaapi Blend + brass dabara set at ₹1,299.",
+      "likes": 120,
+      "comments_count": 5,
+      "shares": 8,
+      "saves": 13,
+      "reach": 1530
+    },
+    {
+      "id": "P24",
+      "datetime": "2026-12-02T08:00:00+05:30",
+      "format": "static",
+      "topic": "offers",
+      "caption": "FLAT 20% off sitewide this weekend. Code KAAPI20.",
+      "likes": 152,
+      "comments_count": 6,
+      "shares": 8,
+      "saves": 18,
+      "reach": 1925
+    },
+    {
+      "id": "P25",
+      "datetime": "2026-12-02T19:00:00+05:30",
+      "format": "carousel",
+      "topic": "brewing tips",
+      "caption": "Aeropress inverted vs standard: which one wins? Swipe.",
+      "likes": 879,
+      "comments_count": 41,
+      "shares": 44,
+      "saves": 399,
+      "reach": 10579
+    },
+    {
+      "id": "P26",
+      "datetime": "2026-12-03T16:00:00+05:30",
+      "format": "carousel",
+      "topic": "coffee origin",
+      "caption": "What 'monsooned' coffee actually means.",
+      "likes": 364,
+      "comments_count": 17,
+      "shares": 24,
+      "saves": 48,
+      "reach": 4841
+    },
+    {
+      "id": "P27",
+      "datetime": "2026-12-04T19:00:00+05:30",
+      "format": "reel",
+      "topic": "behind-the-scenes",
+      "caption": "Packing day chaos. Every pouch is hand-sealed and nitrogen-flushed.",
+      "likes": 1137,
+      "comments_count": 54,
+      "shares": 179,
+      "saves": 154,
+      "reach": 14990
+    },
+    {
+      "id": "P28",
+      "datetime": "2026-12-05T10:00:00+05:30",
+      "format": "static",
+      "topic": "offers",
+      "caption": "Buy 2 get 1 free on all 250g pouches. Today only!",
+      "likes": 133,
+      "comments_count": 6,
+      "shares": 7,
+      "saves": 17,
+      "reach": 1762
+    },
+    {
+      "id": "P29",
+      "datetime": "2026-12-05T18:00:00+05:30",
+      "format": "carousel",
+      "topic": "brewing tips",
+      "caption": "Pour-over ratio cheat sheet: 1:16, 94°C, 3 minutes. Swipe for the full guide.",
+      "likes": 1123,
+      "comments_count": 43,
+      "shares": 65,
+      "saves": 561,
+      "reach": 13491
+    },
+    {
+      "id": "P30",
+      "datetime": "2026-12-06T17:00:00+05:30",
+      "format": "carousel",
+      "topic": "new launch",
+      "caption": "Introducing Cold Brew Bags: steep overnight, wake up to coffee.",
+      "likes": 499,
+      "comments_count": 22,
+      "shares": 28,
+      "saves": 54,
+      "reach": 6011
+    },
+    {
+      "id": "P31",
+      "datetime": "2026-12-07T08:00:00+05:30",
+      "format": "story",
+      "topic": "brewing tips",
+      "caption": "French press too muddy? It's your grind. Swipe to fix it in 30 seconds.",
+      "likes": 235,
+      "comments_count": 9,
+      "shares": 12,
+      "saves": 106,
+      "reach": 2783
+    },
+    {
+      "id": "P32",
+      "datetime": "2026-12-07T18:00:00+05:30",
+      "format": "reel",
+      "topic": "coffee origin",
+      "caption": "Chikmagalur: where Indian coffee began, with 7 smuggled seeds in 1670.",
+      "likes": 500,
+      "comments_count": 21,
+      "shares": 27,
+      "saves": 55,
+      "reach": 6250
+    },
+    {
+      "id": "P33",
+      "datetime": "2026-12-08T13:00:00+05:30",
+      "format": "static",
+      "topic": "customer stories",
+      "caption": "@sneha.iyer's Sunday filter kaapi ritual made our week.",
+      "likes": 283,
+      "comments_count": 10,
+      "shares": 18,
+      "saves": 38,
+      "reach": 3358
+    },
+    {
+      "id": "P34",
+      "datetime": "2026-12-09T09:00:00+05:30",
+      "format": "static",
+      "topic": "coffee origin",
+      "caption": "Shade-grown under pepper vines: why Coorg coffee tastes the way it does.",
+      "likes": 224,
+      "comments_count": 10,
+      "shares": 11,
+      "saves": 24,
+      "reach": 2854
+    },
+    {
+      "id": "P35",
+      "datetime": "2026-12-09T19:00:00+05:30",
+      "format": "reel",
+      "topic": "offers",
+      "caption": "Subscribe & save 15% on every monthly delivery.",
+      "likes": 343,
+      "comments_count": 14,
+      "shares": 22,
+      "saves": 44,
+      "reach": 4106
+    },
+    {
+      "id": "P36",
+      "datetime": "2026-12-10T12:00:00+05:30",
+      "format": "carousel",
+      "topic": "behind-the-scenes",
+      "caption": "Why our roaster is named 'Ammu' (and why she runs hot on Mondays).",
+      "likes": 616,
+      "comments_count": 25,
+      "shares": 109,
+      "saves": 72,
+      "reach": 8058
+    },
+    {
+      "id": "P37",
+      "datetime": "2026-12-11T19:00:00+05:30",
+      "format": "reel",
+      "topic": "behind-the-scenes",
+      "caption": "5am at the roastery. This is what 12 kg of Attikan Estate sounds like when it hits first crack.",
+      "likes": 1411,
+      "comments_count": 70,
+      "shares": 246,
+      "saves": 148,
+      "reach": 16581
+    },
+    {
+      "id": "P38",
+      "datetime": "2026-12-12T12:00:00+05:30",
+      "format": "story",
+      "topic": "new launch",
+      "caption": "Baba Budan Giri single origin just dropped. Bright, floral, citrusy.",
+      "likes": 272,
+      "comments_count": 10,
+      "shares": 16,
+      "saves": 29,
+      "reach": 3104
+    },
+    {
+      "id": "P39",
+      "datetime": "2026-12-12T18:00:00+05:30",
+      "format": "carousel",
+      "topic": "brewing tips",
+      "caption": "Moka pot mistakes everyone makes (we made all of them).",
+      "likes": 1054,
+      "comments_count": 40,
+      "shares": 62,
+      "saves": 534,
+      "reach": 13317
+    },
+    {
+      "id": "P40",
+      "datetime": "2026-12-13T11:00:00+05:30",
+      "format": "carousel",
+      "topic": "customer stories",
+      "caption": "A Chennai café owner on why she switched to Kaapi Kulture beans.",
+      "likes": 479,
+      "comments_count": 17,
+      "shares": 31,
+      "saves": 66,
+      "reach": 5763
+    }
+  ],
+  "comments": [
+    {
+      "id": "C001",
+      "post_id": "P01",
+      "username": "priya_k",
+      "text": "Ordered the Coorg Honey on the 14th, still says 'processing'. Order #KK4471. Can someone check?",
+      "timestamp": "2026-11-16T09:57:00+05:30",
+      "sentiment": "negative",
+      "reply": "Hi Priya, so sorry about this. We've flagged #KK4471 with our dispatch team and will DM you a tracking link today. – Team Kaapi"
+    },
+    {
+      "id": "C002",
+      "post_id": "P02",
+      "username": "varunreddy_hyd",
+      "text": "Which estates do you source from?",
+      "timestamp": "2026-11-17T06:24:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C003",
+      "post_id": "P02",
+      "username": "deepa.m92",
+      "text": "Proud of Indian coffee",
+      "timestamp": "2026-11-17T07:43:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C004",
+      "post_id": "P02",
+      "username": "harsh_m92",
+      "text": "Proud of Indian coffee",
+      "timestamp": "2026-11-17T08:25:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C005",
+      "post_id": "P03",
+      "username": "nikhil_das92",
+      "text": "Saving this!",
+      "timestamp": "2026-11-17T22:15:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C006",
+      "post_id": "P03",
+      "username": "ritumenon_chn",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-11-18T00:48:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C007",
+      "post_id": "P04",
+      "username": "rahul.brews",
+      "text": "What ratio do you recommend for the Attikan Estate on a V60? I'm getting sour cups at 1:15.",
+      "timestamp": "2026-11-18T10:59:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Sour usually means under-extracted, Rahul. Go a notch finer and try 1:16 at 94°C. Tell us how it goes! – Team Kaapi"
+    },
+    {
+      "id": "C008",
+      "post_id": "P04",
+      "username": "prateek.pillai_eats",
+      "text": "Does this work with pre-ground coffee?",
+      "timestamp": "2026-11-18T11:28:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C009",
+      "post_id": "P04",
+      "username": "manishpatel92",
+      "text": "Tried it this morning, game changer",
+      "timestamp": "2026-11-18T15:07:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C010",
+      "post_id": "P05",
+      "username": "sneha.iyer",
+      "text": "Omg I'm featured!! Thank you Kaapi Kulture 🥹",
+      "timestamp": "2026-11-18T18:44:00+05:30",
+      "sentiment": "positive",
+      "reply": "You made our week, Sneha! Thank you for sharing your ritual ☕ – Team Kaapi"
+    },
+    {
+      "id": "C011",
+      "post_id": "P05",
+      "username": "varun.menon_99",
+      "text": "This is why I buy from you",
+      "timestamp": "2026-11-18T19:27:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C012",
+      "post_id": "P05",
+      "username": "varun_pillai_eats",
+      "text": "This is why I buy from you",
+      "timestamp": "2026-11-19T07:03:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C013",
+      "post_id": "P05",
+      "username": "deepa_iyer_99",
+      "text": "Feature me next 😄",
+      "timestamp": "2026-11-19T07:32:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C014",
+      "post_id": "P06",
+      "username": "vikram_filterkaapi",
+      "text": "Any combo with a brass filter set? Steel ones don't feel the same.",
+      "timestamp": "2026-11-19T15:32:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Our festive combo has a brass dabara set! Link in bio, Vikram. – Team Kaapi"
+    },
+    {
+      "id": "C015",
+      "post_id": "P07",
+      "username": "shreya.pillai_blr",
+      "text": "Respect to the team waking up at 5am",
+      "timestamp": "2026-11-20T21:20:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C016",
+      "post_id": "P07",
+      "username": "anjali_rao_99",
+      "text": "Respect to the team waking up at 5am",
+      "timestamp": "2026-11-20T21:46:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C017",
+      "post_id": "P07",
+      "username": "aditimenon92",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-11-21T01:22:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C018",
+      "post_id": "P07",
+      "username": "ishita_pillai_hyd",
+      "text": "The roaster sounds like rain 😍",
+      "timestamp": "2026-11-21T02:09:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C019",
+      "post_id": "P07",
+      "username": "shreya.rao92",
+      "text": "More of these reels please!",
+      "timestamp": "2026-11-21T02:52:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C020",
+      "post_id": "P07",
+      "username": "nikhil.das92",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-11-21T02:54:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C021",
+      "post_id": "P07",
+      "username": "amanm_mum",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-11-21T05:06:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C022",
+      "post_id": "P07",
+      "username": "kritis_99",
+      "text": "More of these reels please!",
+      "timestamp": "2026-11-21T05:16:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C023",
+      "post_id": "P07",
+      "username": "nandini_pillai_hyd",
+      "text": "More of these reels please!",
+      "timestamp": "2026-11-21T07:41:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C024",
+      "post_id": "P07",
+      "username": "nikhil_patel",
+      "text": "Respect to the team waking up at 5am",
+      "timestamp": "2026-11-21T07:49:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C025",
+      "post_id": "P07",
+      "username": "aman.raox",
+      "text": "More of these reels please!",
+      "timestamp": "2026-11-21T08:51:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C026",
+      "post_id": "P07",
+      "username": "ananyanair_chn",
+      "text": "More of these reels please!",
+      "timestamp": "2026-11-21T09:32:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C027",
+      "post_id": "P07",
+      "username": "karthik.k_blr",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-11-21T09:54:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C028",
+      "post_id": "P08",
+      "username": "abhishek.rao_chn",
+      "text": "So wholesome",
+      "timestamp": "2026-11-21T18:19:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C029",
+      "post_id": "P08",
+      "username": "manish_reddy_hyd",
+      "text": "So wholesome",
+      "timestamp": "2026-11-21T18:57:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C030",
+      "post_id": "P09",
+      "username": "pooja_m_blr",
+      "text": "Finally a ratio guide that makes sense",
+      "timestamp": "2026-11-21T21:02:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C031",
+      "post_id": "P09",
+      "username": "vikram_filterkaapi",
+      "text": "Real filter kaapi needs chicory. What's the ratio in your Classic blend?",
+      "timestamp": "2026-11-21T22:59:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Our Classic Filter Kaapi is 80:20 coffee to chicory, Vikram. Traditional, but not too bitter. – Team Kaapi"
+    },
+    {
+      "id": "C032",
+      "post_id": "P09",
+      "username": "prateeknair_mum",
+      "text": "Does this work with pre-ground coffee?",
+      "timestamp": "2026-11-22T00:48:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C033",
+      "post_id": "P09",
+      "username": "karthik.iyerx",
+      "text": "Saving this!",
+      "timestamp": "2026-11-22T01:51:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C034",
+      "post_id": "P09",
+      "username": "aman.nair",
+      "text": "Finally a ratio guide that makes sense",
+      "timestamp": "2026-11-22T03:11:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C035",
+      "post_id": "P09",
+      "username": "abhishekpillai_blr",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-11-22T04:47:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C036",
+      "post_id": "P09",
+      "username": "joseph_sharma",
+      "text": "My moka pot keeps sputtering, help",
+      "timestamp": "2026-11-22T07:33:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C037",
+      "post_id": "P10",
+      "username": "rahul.brews",
+      "text": "The 7 seeds story never gets old. Baba Budan was a legend.",
+      "timestamp": "2026-11-22T13:46:00+05:30",
+      "sentiment": "positive",
+      "reply": "A true legend! Thanks for always nerding out with us, Rahul. – Team Kaapi"
+    },
+    {
+      "id": "C038",
+      "post_id": "P11",
+      "username": "meera.sips",
+      "text": "COLD BREW BAGS 😍 finally. Ordering 3 packs.",
+      "timestamp": "2026-11-23T09:47:00+05:30",
+      "sentiment": "positive",
+      "reply": "Yay! Enjoy every overnight steep, Meera ☕ – Team Kaapi"
+    },
+    {
+      "id": "C039",
+      "post_id": "P11",
+      "username": "priya_k",
+      "text": "Got my order finally, the Coorg Honey is incredible. But 9 days for delivery is a lot.",
+      "timestamp": "2026-11-23T10:11:00+05:30",
+      "sentiment": "mixed",
+      "reply": "Thank you for your patience, Priya, and so glad you love it. We're fixing our Bengaluru dispatch delays. – Team Kaapi"
+    },
+    {
+      "id": "C040",
+      "post_id": "P11",
+      "username": "suresh.sharma_99",
+      "text": "Need this in 1kg",
+      "timestamp": "2026-11-23T20:26:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C041",
+      "post_id": "P11",
+      "username": "karthik_sharma.in",
+      "text": "Packaging looks gorgeous",
+      "timestamp": "2026-11-23T21:10:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C042",
+      "post_id": "P12",
+      "username": "priya_k",
+      "text": "Second time my order is stuck (#KK5120). Really want to keep supporting you guys but this is frustrating.",
+      "timestamp": "2026-11-23T21:35:00+05:30",
+      "sentiment": "negative",
+      "reply": "Priya, you're right to be frustrated. Our ops lead is personally tracking #KK5120 and will DM you within the hour. – Team Kaapi"
+    },
+    {
+      "id": "C043",
+      "post_id": "P12",
+      "username": "yashm_hyd",
+      "text": "Meh, not a big discount",
+      "timestamp": "2026-11-23T22:02:00+05:30",
+      "sentiment": "negative",
+      "reply": "We hear you. Thanks for the honest feedback. – Team Kaapi"
+    },
+    {
+      "id": "C044",
+      "post_id": "P12",
+      "username": "arjun_codes_coffee",
+      "text": "20% off on prices you raised last month isn't really an offer.",
+      "timestamp": "2026-11-24T00:14:00+05:30",
+      "sentiment": "negative",
+      "reply": "Fair point, Arjun. Our prices moved with green coffee costs in October. We'll be clearer about that. – Team Kaapi"
+    },
+    {
+      "id": "C045",
+      "post_id": "P12",
+      "username": "gautam.kx",
+      "text": "Is this valid on subscriptions?",
+      "timestamp": "2026-11-24T07:08:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C046",
+      "post_id": "P13",
+      "username": "rahul.brews",
+      "text": "Went finer + 1:16 like you said. Massive difference. Sweet, chocolatey, no sourness 🔥",
+      "timestamp": "2026-11-24T18:40:00+05:30",
+      "sentiment": "positive",
+      "reply": "Yesss! That's the Attikan sweet spot. Happy brewing, Rahul ☕ – Team Kaapi"
+    },
+    {
+      "id": "C047",
+      "post_id": "P13",
+      "username": "abhishek.sharma.in",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-11-24T19:20:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C048",
+      "post_id": "P13",
+      "username": "ritu_sharma_eats",
+      "text": "My moka pot keeps sputtering, help",
+      "timestamp": "2026-11-24T21:05:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C049",
+      "post_id": "P13",
+      "username": "priya_k",
+      "text": "Okay the replacement + the handwritten note made my day. Thank you team!",
+      "timestamp": "2026-11-24T21:38:00+05:30",
+      "sentiment": "positive",
+      "reply": "That means a lot, Priya. Thank you for sticking with us ☕ – Team Kaapi"
+    },
+    {
+      "id": "C050",
+      "post_id": "P13",
+      "username": "harshsharma_mum",
+      "text": "My moka pot keeps sputtering, help",
+      "timestamp": "2026-11-25T00:17:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C051",
+      "post_id": "P13",
+      "username": "nandini.menon_mum",
+      "text": "Saving this!",
+      "timestamp": "2026-11-25T05:40:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C052",
+      "post_id": "P13",
+      "username": "nandinireddy",
+      "text": "Saving this!",
+      "timestamp": "2026-11-25T08:55:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C053",
+      "post_id": "P14",
+      "username": "farah_k_chn",
+      "text": "Fascinating read",
+      "timestamp": "2026-11-25T19:27:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C054",
+      "post_id": "P15",
+      "username": "pooja.reddy92",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-11-25T20:24:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C055",
+      "post_id": "P14",
+      "username": "yashs_99",
+      "text": "Fascinating read",
+      "timestamp": "2026-11-25T21:37:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C056",
+      "post_id": "P15",
+      "username": "deepareddy_eats",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-11-25T22:02:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C057",
+      "post_id": "P15",
+      "username": "rahul.brews",
+      "text": "How long do you rest beans after roasting before shipping?",
+      "timestamp": "2026-11-25T23:24:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We rest 48–72 hours so the CO2 settles, then ship. Best brewed 7–21 days post-roast. – Team Kaapi"
+    },
+    {
+      "id": "C058",
+      "post_id": "P15",
+      "username": "ishita.das_hyd",
+      "text": "More of these reels please!",
+      "timestamp": "2026-11-26T00:09:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C059",
+      "post_id": "P15",
+      "username": "nikhil.patel_eats",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-11-26T00:15:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C060",
+      "post_id": "P15",
+      "username": "varunsharma_hyd",
+      "text": "The roaster sounds like rain 😍",
+      "timestamp": "2026-11-26T01:41:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C061",
+      "post_id": "P15",
+      "username": "rohan.nair_eats",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-11-26T04:32:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C062",
+      "post_id": "P15",
+      "username": "kriti_menon_chn",
+      "text": "The roaster sounds like rain 😍",
+      "timestamp": "2026-11-26T08:07:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C063",
+      "post_id": "P15",
+      "username": "ananyareddy_eats",
+      "text": "The roaster sounds like rain 😍",
+      "timestamp": "2026-11-26T08:51:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C064",
+      "post_id": "P16",
+      "username": "ritu_menon_eats",
+      "text": "This is why I buy from you",
+      "timestamp": "2026-11-26T19:13:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C065",
+      "post_id": "P16",
+      "username": "shreyamenon.in",
+      "text": "This is why I buy from you",
+      "timestamp": "2026-11-26T19:15:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C066",
+      "post_id": "P16",
+      "username": "priya_k",
+      "text": "Love seeing these stories. Mine would be 'waited 2 weeks, worth it' haha",
+      "timestamp": "2026-11-26T23:18:00+05:30",
+      "sentiment": "mixed",
+      "reply": "Ha, fair! We owe you a faster one next time, Priya. – Team Kaapi"
+    },
+    {
+      "id": "C067",
+      "post_id": "P16",
+      "username": "gautam_pillai_hyd",
+      "text": "Lovely setup!",
+      "timestamp": "2026-11-27T08:44:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C068",
+      "post_id": "P17",
+      "username": "pooja_patel_chn",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-11-27T20:38:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C069",
+      "post_id": "P17",
+      "username": "joseph_das_hyd",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-11-28T01:03:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C070",
+      "post_id": "P17",
+      "username": "divya_reddy",
+      "text": "More of these reels please!",
+      "timestamp": "2026-11-28T01:18:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C071",
+      "post_id": "P17",
+      "username": "lakshmi_reddy_hyd",
+      "text": "More of these reels please!",
+      "timestamp": "2026-11-28T01:43:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C072",
+      "post_id": "P17",
+      "username": "deepaiyer_eats",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-11-28T01:54:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C073",
+      "post_id": "P17",
+      "username": "siddharth.s_99",
+      "text": "Respect to the team waking up at 5am",
+      "timestamp": "2026-11-28T02:32:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C074",
+      "post_id": "P17",
+      "username": "karthik.pillai_hyd",
+      "text": "Respect to the team waking up at 5am",
+      "timestamp": "2026-11-28T02:40:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C075",
+      "post_id": "P17",
+      "username": "sameer.rao_chn",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-11-28T03:50:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C076",
+      "post_id": "P17",
+      "username": "rohan_das_hyd",
+      "text": "The roaster sounds like rain 😍",
+      "timestamp": "2026-11-28T05:59:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C077",
+      "post_id": "P17",
+      "username": "karthik_reddy_chn",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-11-28T09:47:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C078",
+      "post_id": "P18",
+      "username": "abhishekm_chn",
+      "text": "Meh, not a big discount",
+      "timestamp": "2026-11-28T13:51:00+05:30",
+      "sentiment": "negative",
+      "reply": "We hear you. Thanks for the honest feedback. – Team Kaapi"
+    },
+    {
+      "id": "C079",
+      "post_id": "P18",
+      "username": "ishitak_hyd",
+      "text": "Code not working",
+      "timestamp": "2026-11-28T14:18:00+05:30",
+      "sentiment": "negative",
+      "reply": "We hear you. Thanks for the honest feedback. – Team Kaapi"
+    },
+    {
+      "id": "C080",
+      "post_id": "P19",
+      "username": "amanmenon_99",
+      "text": "How is it different from the Attikan?",
+      "timestamp": "2026-11-28T18:58:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C081",
+      "post_id": "P19",
+      "username": "deepa.iyer.in",
+      "text": "Just ordered!",
+      "timestamp": "2026-11-28T20:56:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C082",
+      "post_id": "P19",
+      "username": "tanvidas_blr",
+      "text": "How is it different from the Attikan?",
+      "timestamp": "2026-11-28T22:55:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C083",
+      "post_id": "P18",
+      "username": "nandinis_mum",
+      "text": "Delivery takes forever though",
+      "timestamp": "2026-11-28T23:28:00+05:30",
+      "sentiment": "negative",
+      "reply": "Sorry about this. Could you DM us your order number so we can sort it out? – Team Kaapi"
+    },
+    {
+      "id": "C084",
+      "post_id": "P19",
+      "username": "pooja.reddy_hyd",
+      "text": "Just ordered!",
+      "timestamp": "2026-11-28T23:39:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C085",
+      "post_id": "P19",
+      "username": "karthik.menon92",
+      "text": "How is it different from the Attikan?",
+      "timestamp": "2026-11-29T00:55:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C086",
+      "post_id": "P18",
+      "username": "prateekpatel_99",
+      "text": "Does this apply to the gift sets?",
+      "timestamp": "2026-11-29T01:22:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C087",
+      "post_id": "P19",
+      "username": "deepamenon_eats",
+      "text": "Price?",
+      "timestamp": "2026-11-29T01:52:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C088",
+      "post_id": "P18",
+      "username": "rohanrao_blr",
+      "text": "Is this valid on subscriptions?",
+      "timestamp": "2026-11-29T03:19:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C089",
+      "post_id": "P19",
+      "username": "ritumenon_mum",
+      "text": "Packaging looks gorgeous",
+      "timestamp": "2026-11-29T05:28:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C090",
+      "post_id": "P19",
+      "username": "rohansharmax",
+      "text": "Need this in 1kg",
+      "timestamp": "2026-11-29T06:11:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C091",
+      "post_id": "P20",
+      "username": "neha.raox",
+      "text": "Does this work with pre-ground coffee?",
+      "timestamp": "2026-11-29T12:12:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C092",
+      "post_id": "P20",
+      "username": "meera.sips",
+      "text": "Can I use the cold brew bags with oat milk? Tastes a bit thin.",
+      "timestamp": "2026-11-29T13:01:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Yes! Steep 2 bags in 500ml instead of 1, then add oat milk. Much richer. – Team Kaapi"
+    },
+    {
+      "id": "C093",
+      "post_id": "P20",
+      "username": "sneha.iyer",
+      "text": "Tried the paati-style decoction. My amma approved, which is a big deal.",
+      "timestamp": "2026-11-29T13:10:00+05:30",
+      "sentiment": "positive",
+      "reply": "Amma approval is the highest honour! – Team Kaapi"
+    },
+    {
+      "id": "C094",
+      "post_id": "P20",
+      "username": "rahul.brews",
+      "text": "Moka pot people: don't tamp the basket. Learned that the hard way.",
+      "timestamp": "2026-11-29T14:29:00+05:30",
+      "sentiment": "positive",
+      "reply": "Wise words, Rahul! Level it, never tamp. – Team Kaapi"
+    },
+    {
+      "id": "C095",
+      "post_id": "P20",
+      "username": "nandini_sharma.in",
+      "text": "Does this work with pre-ground coffee?",
+      "timestamp": "2026-11-29T15:59:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C096",
+      "post_id": "P20",
+      "username": "harsh_menon_mum",
+      "text": "Does this work with pre-ground coffee?",
+      "timestamp": "2026-11-29T16:58:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C097",
+      "post_id": "P20",
+      "username": "kriti_m_blr",
+      "text": "Tried it this morning, game changer",
+      "timestamp": "2026-11-30T00:55:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C098",
+      "post_id": "P20",
+      "username": "deepak.in",
+      "text": "My moka pot keeps sputtering, help",
+      "timestamp": "2026-11-30T01:17:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C099",
+      "post_id": "P22",
+      "username": "tanvi.s92",
+      "text": "Lovely setup!",
+      "timestamp": "2026-11-30T20:02:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C100",
+      "post_id": "P22",
+      "username": "nehaiyer_eats",
+      "text": "Feature me next 😄",
+      "timestamp": "2026-12-01T03:33:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C101",
+      "post_id": "P22",
+      "username": "siddharth_nairx",
+      "text": "Feature me next 😄",
+      "timestamp": "2026-12-01T04:39:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C102",
+      "post_id": "P22",
+      "username": "nehaiyer.in",
+      "text": "This is why I buy from you",
+      "timestamp": "2026-12-01T07:50:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C103",
+      "post_id": "P23",
+      "username": "meera.sips",
+      "text": "Will the cold brew bags be part of the sale? 👀",
+      "timestamp": "2026-12-01T16:47:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Not this time, Meera, they're a small batch. But subscribers get them first! – Team Kaapi"
+    },
+    {
+      "id": "C104",
+      "post_id": "P23",
+      "username": "karthikiyer_99",
+      "text": "Ordered!",
+      "timestamp": "2026-12-02T00:59:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C105",
+      "post_id": "P24",
+      "username": "divya_menon92",
+      "text": "Does this apply to the gift sets?",
+      "timestamp": "2026-12-02T10:54:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C106",
+      "post_id": "P24",
+      "username": "arjun_codes_coffee",
+      "text": "Buy 2 get 1 but only on 250g? Feels like a clearance.",
+      "timestamp": "2026-12-02T12:41:00+05:30",
+      "sentiment": "negative",
+      "reply": "Hear you, Arjun. It's on 250g because that's what's freshest in stock right now, no clearance. – Team Kaapi"
+    },
+    {
+      "id": "C107",
+      "post_id": "P25",
+      "username": "rahul.brews",
+      "text": "Any tips for cold brew with a coarser roast? Mine tastes flat.",
+      "timestamp": "2026-12-02T23:54:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Try 1:8, steep 16 hrs in the fridge, and use a medium roast like Attikan for more brightness. – Team Kaapi"
+    },
+    {
+      "id": "C108",
+      "post_id": "P25",
+      "username": "aditi.reddyx",
+      "text": "Finally a ratio guide that makes sense",
+      "timestamp": "2026-12-03T00:03:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C109",
+      "post_id": "P25",
+      "username": "manish.k_eats",
+      "text": "Does this work with pre-ground coffee?",
+      "timestamp": "2026-12-03T01:05:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C110",
+      "post_id": "P25",
+      "username": "tanviiyer",
+      "text": "Does this work with pre-ground coffee?",
+      "timestamp": "2026-12-03T02:54:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C111",
+      "post_id": "P25",
+      "username": "joseph_reddy_99",
+      "text": "Finally a ratio guide that makes sense",
+      "timestamp": "2026-12-03T03:09:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C112",
+      "post_id": "P25",
+      "username": "neha_iyer_mum",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-12-03T05:25:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C113",
+      "post_id": "P25",
+      "username": "nandini_pillaix",
+      "text": "My moka pot keeps sputtering, help",
+      "timestamp": "2026-12-03T09:17:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C114",
+      "post_id": "P25",
+      "username": "aditirao_eats",
+      "text": "My moka pot keeps sputtering, help",
+      "timestamp": "2026-12-03T09:52:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C115",
+      "post_id": "P26",
+      "username": "nandini.nair92",
+      "text": "Didn't know this history!",
+      "timestamp": "2026-12-03T16:31:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C116",
+      "post_id": "P26",
+      "username": "arjun_codes_coffee",
+      "text": "Okay this origin content is genuinely good. More of this, fewer discount posts.",
+      "timestamp": "2026-12-03T16:39:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you, Arjun, noted! More stories from the farms coming. – Team Kaapi"
+    },
+    {
+      "id": "C117",
+      "post_id": "P26",
+      "username": "vikram_filterkaapi",
+      "text": "My grandfather grew coffee near Sakleshpur. Brings back memories.",
+      "timestamp": "2026-12-03T18:51:00+05:30",
+      "sentiment": "positive",
+      "reply": "What a lovely connection, Vikram. Thank you for sharing. – Team Kaapi"
+    },
+    {
+      "id": "C118",
+      "post_id": "P26",
+      "username": "karthik_patel_blr",
+      "text": "Didn't know this history!",
+      "timestamp": "2026-12-03T19:35:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C119",
+      "post_id": "P26",
+      "username": "nandini.k_chn",
+      "text": "Proud of Indian coffee",
+      "timestamp": "2026-12-03T21:09:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C120",
+      "post_id": "P27",
+      "username": "lakshminair.in",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-12-04T19:52:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C121",
+      "post_id": "P27",
+      "username": "yash.iyer_blr",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-12-04T20:55:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C122",
+      "post_id": "P27",
+      "username": "karthik.das_eats",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-12-04T20:55:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C123",
+      "post_id": "P27",
+      "username": "varun_rao.in",
+      "text": "The roaster sounds like rain 😍",
+      "timestamp": "2026-12-04T22:02:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C124",
+      "post_id": "P27",
+      "username": "aditi.das_blr",
+      "text": "Respect to the team waking up at 5am",
+      "timestamp": "2026-12-04T22:42:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C125",
+      "post_id": "P27",
+      "username": "rohanrao_hyd",
+      "text": "More of these reels please!",
+      "timestamp": "2026-12-04T23:36:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C126",
+      "post_id": "P27",
+      "username": "joseph.reddy92",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-12-05T01:15:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C127",
+      "post_id": "P27",
+      "username": "nehapillai_hyd",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-12-05T02:14:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C128",
+      "post_id": "P27",
+      "username": "ritu.nair_blr",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-12-05T05:35:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C129",
+      "post_id": "P27",
+      "username": "pooja.s_99",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-12-05T06:36:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C130",
+      "post_id": "P27",
+      "username": "yash_dasx",
+      "text": "Respect to the team waking up at 5am",
+      "timestamp": "2026-12-05T07:34:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C131",
+      "post_id": "P27",
+      "username": "tanvi.iyer_99",
+      "text": "More of these reels please!",
+      "timestamp": "2026-12-05T09:03:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C132",
+      "post_id": "P28",
+      "username": "arjun_codes_coffee",
+      "text": "Free shipping above ₹799 is the first offer that actually makes sense.",
+      "timestamp": "2026-12-05T11:45:00+05:30",
+      "sentiment": "mixed",
+      "reply": "Glad this one works for you, Arjun. – Team Kaapi"
+    },
+    {
+      "id": "C133",
+      "post_id": "P29",
+      "username": "ishitam_blr",
+      "text": "Does this work with pre-ground coffee?",
+      "timestamp": "2026-12-05T18:42:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C134",
+      "post_id": "P28",
+      "username": "ishitapatel_chn",
+      "text": "Delivery takes forever though",
+      "timestamp": "2026-12-05T20:37:00+05:30",
+      "sentiment": "negative",
+      "reply": "Sorry about this. Could you DM us your order number so we can sort it out? – Team Kaapi"
+    },
+    {
+      "id": "C135",
+      "post_id": "P29",
+      "username": "abhishek.m_mum",
+      "text": "Finally a ratio guide that makes sense",
+      "timestamp": "2026-12-05T22:22:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C136",
+      "post_id": "P29",
+      "username": "nikhil_menon92",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-12-05T23:28:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C137",
+      "post_id": "P29",
+      "username": "prateek_s_hyd",
+      "text": "Does this work with pre-ground coffee?",
+      "timestamp": "2026-12-06T04:58:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C138",
+      "post_id": "P29",
+      "username": "varunrao.in",
+      "text": "My moka pot keeps sputtering, help",
+      "timestamp": "2026-12-06T07:40:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C139",
+      "post_id": "P30",
+      "username": "amaniyer92",
+      "text": "Just ordered!",
+      "timestamp": "2026-12-06T17:46:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C140",
+      "post_id": "P30",
+      "username": "nandini.k_hyd",
+      "text": "Price?",
+      "timestamp": "2026-12-07T00:35:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C141",
+      "post_id": "P30",
+      "username": "anjalireddy92",
+      "text": "How is it different from the Attikan?",
+      "timestamp": "2026-12-07T03:35:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C142",
+      "post_id": "P31",
+      "username": "ananyasharma_blr",
+      "text": "Finally a ratio guide that makes sense",
+      "timestamp": "2026-12-07T10:14:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C143",
+      "post_id": "P31",
+      "username": "josephm_eats",
+      "text": "Finally a ratio guide that makes sense",
+      "timestamp": "2026-12-07T14:19:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C144",
+      "post_id": "P31",
+      "username": "josephsharma.in",
+      "text": "Saving this!",
+      "timestamp": "2026-12-07T16:15:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C145",
+      "post_id": "P32",
+      "username": "sureshk_chn",
+      "text": "Proud of Indian coffee",
+      "timestamp": "2026-12-07T21:10:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C146",
+      "post_id": "P31",
+      "username": "sureshm_chn",
+      "text": "My moka pot keeps sputtering, help",
+      "timestamp": "2026-12-07T21:36:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C147",
+      "post_id": "P33",
+      "username": "sneha.iyer",
+      "text": "Tagging you in my latte art attempts, be kind 😂",
+      "timestamp": "2026-12-08T14:11:00+05:30",
+      "sentiment": "positive",
+      "reply": "Always! Can't wait to see them, Sneha. – Team Kaapi"
+    },
+    {
+      "id": "C148",
+      "post_id": "P33",
+      "username": "meera.sips",
+      "text": "My summer is basically cold brew bags + mango. No regrets.",
+      "timestamp": "2026-12-08T15:50:00+05:30",
+      "sentiment": "positive",
+      "reply": "That pairing is elite, Meera. – Team Kaapi"
+    },
+    {
+      "id": "C149",
+      "post_id": "P33",
+      "username": "gautam_k_eats",
+      "text": "Lovely setup!",
+      "timestamp": "2026-12-08T16:19:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C150",
+      "post_id": "P33",
+      "username": "lakshmi.rao.in",
+      "text": "This is why I buy from you",
+      "timestamp": "2026-12-08T19:57:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C151",
+      "post_id": "P33",
+      "username": "aditi.nair",
+      "text": "This is why I buy from you",
+      "timestamp": "2026-12-09T01:44:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C152",
+      "post_id": "P33",
+      "username": "tanvi.k_blr",
+      "text": "This is why I buy from you",
+      "timestamp": "2026-12-09T03:09:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C153",
+      "post_id": "P34",
+      "username": "karthik_k92",
+      "text": "Fascinating read",
+      "timestamp": "2026-12-09T11:21:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C154",
+      "post_id": "P35",
+      "username": "prateek_m_blr",
+      "text": "Meh, not a big discount",
+      "timestamp": "2026-12-09T21:03:00+05:30",
+      "sentiment": "negative",
+      "reply": "We hear you. Thanks for the honest feedback. – Team Kaapi"
+    },
+    {
+      "id": "C155",
+      "post_id": "P34",
+      "username": "nandinidas_mum",
+      "text": "Which estates do you source from?",
+      "timestamp": "2026-12-09T23:15:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C156",
+      "post_id": "P35",
+      "username": "nandini.das_eats",
+      "text": "Delivery takes forever though",
+      "timestamp": "2026-12-10T00:35:00+05:30",
+      "sentiment": "negative",
+      "reply": "We hear you. Thanks for the honest feedback. – Team Kaapi"
+    },
+    {
+      "id": "C157",
+      "post_id": "P35",
+      "username": "aditinair_99",
+      "text": "Ordered!",
+      "timestamp": "2026-12-10T08:46:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C158",
+      "post_id": "P36",
+      "username": "sneha.iyer",
+      "text": "Shankar anna deserves his own reel series.",
+      "timestamp": "2026-12-10T12:30:00+05:30",
+      "sentiment": "positive",
+      "reply": "He's blushing, Sneha. Maybe soon 👀 – Team Kaapi"
+    },
+    {
+      "id": "C159",
+      "post_id": "P36",
+      "username": "varundas_blr",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-12-10T15:20:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C160",
+      "post_id": "P36",
+      "username": "harsh.s_mum",
+      "text": "The roaster sounds like rain 😍",
+      "timestamp": "2026-12-10T18:50:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C161",
+      "post_id": "P36",
+      "username": "harshrao_99",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-12-10T21:34:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C162",
+      "post_id": "P36",
+      "username": "ishita_das_hyd",
+      "text": "The roaster sounds like rain 😍",
+      "timestamp": "2026-12-10T21:50:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C163",
+      "post_id": "P37",
+      "username": "neha.m.in",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-12-11T19:08:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C164",
+      "post_id": "P37",
+      "username": "ritusharma_eats",
+      "text": "More of these reels please!",
+      "timestamp": "2026-12-11T19:11:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C165",
+      "post_id": "P37",
+      "username": "anjali_patel_hyd",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-12-11T20:50:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C166",
+      "post_id": "P37",
+      "username": "manish.nair.in",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-12-11T22:40:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C167",
+      "post_id": "P37",
+      "username": "shreya.s",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-12-11T22:59:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C168",
+      "post_id": "P37",
+      "username": "rahul.brews",
+      "text": "Would love a roastery visit day for customers someday!",
+      "timestamp": "2026-12-11T23:19:00+05:30",
+      "sentiment": "positive",
+      "reply": "Noted, Rahul, and you'd be first on the list. – Team Kaapi"
+    },
+    {
+      "id": "C169",
+      "post_id": "P37",
+      "username": "anjalinair_chn",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-12-11T23:30:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C170",
+      "post_id": "P37",
+      "username": "deepa.menon_mum",
+      "text": "More of these reels please!",
+      "timestamp": "2026-12-12T00:16:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C171",
+      "post_id": "P37",
+      "username": "shreya.das_eats",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-12-12T00:25:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C172",
+      "post_id": "P37",
+      "username": "sameer_nair.in",
+      "text": "More of these reels please!",
+      "timestamp": "2026-12-12T00:53:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C173",
+      "post_id": "P37",
+      "username": "joseph_pillai.in",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-12-12T01:05:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C174",
+      "post_id": "P37",
+      "username": "anjalik_hyd",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-12-12T02:47:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C175",
+      "post_id": "P37",
+      "username": "shreya.iyer_blr",
+      "text": "Love seeing the people behind the coffee",
+      "timestamp": "2026-12-12T03:47:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C176",
+      "post_id": "P37",
+      "username": "pooja_das_chn",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-12-12T05:29:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C177",
+      "post_id": "P37",
+      "username": "nandiniiyer_99",
+      "text": "Respect to the team waking up at 5am",
+      "timestamp": "2026-12-12T05:56:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C178",
+      "post_id": "P37",
+      "username": "nikhil.m_99",
+      "text": "More of these reels please!",
+      "timestamp": "2026-12-12T06:58:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C179",
+      "post_id": "P37",
+      "username": "nikhils",
+      "text": "Can we visit the roastery?",
+      "timestamp": "2026-12-12T08:06:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C180",
+      "post_id": "P37",
+      "username": "pooja_nair_mum",
+      "text": "This is so satisfying to watch",
+      "timestamp": "2026-12-12T08:42:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C181",
+      "post_id": "P38",
+      "username": "meera.sips",
+      "text": "Out of stock again?? These sell out so fast 😭",
+      "timestamp": "2026-12-12T12:35:00+05:30",
+      "sentiment": "negative",
+      "reply": "Sorry, Meera! Next batch drops in about two weeks. We'll ping you first. – Team Kaapi"
+    },
+    {
+      "id": "C182",
+      "post_id": "P38",
+      "username": "vikram_filterkaapi",
+      "text": "All these fancy single origins, but please don't forget the classic filter crowd.",
+      "timestamp": "2026-12-12T13:54:00+05:30",
+      "sentiment": "mixed",
+      "reply": "Never, Vikram! The Classic Filter blend is our heart. – Team Kaapi"
+    },
+    {
+      "id": "C183",
+      "post_id": "P38",
+      "username": "sneha.iyer",
+      "text": "Coorg Honey + jaggery notes = my new Sunday.",
+      "timestamp": "2026-12-12T15:44:00+05:30",
+      "sentiment": "positive",
+      "reply": "Perfect Sunday pairing, Sneha. – Team Kaapi"
+    },
+    {
+      "id": "C184",
+      "post_id": "P38",
+      "username": "rahul.brews",
+      "text": "Is the Monsoon Malabar good for espresso or more of a filter coffee?",
+      "timestamp": "2026-12-12T16:02:00+05:30",
+      "sentiment": "neutral",
+      "reply": "It shines as espresso, Rahul: low acidity, heavy body. Also great as a strong South Indian filter. – Team Kaapi"
+    },
+    {
+      "id": "C185",
+      "post_id": "P38",
+      "username": "aditi.nair.in",
+      "text": "Price?",
+      "timestamp": "2026-12-12T18:04:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C186",
+      "post_id": "P39",
+      "username": "manish.das92",
+      "text": "Tried it this morning, game changer",
+      "timestamp": "2026-12-12T18:45:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C187",
+      "post_id": "P39",
+      "username": "deepasharma.in",
+      "text": "Tried it this morning, game changer",
+      "timestamp": "2026-12-12T18:46:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C188",
+      "post_id": "P39",
+      "username": "rohan.m_mum",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-12-12T19:07:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C189",
+      "post_id": "P39",
+      "username": "vikram_filterkaapi",
+      "text": "Brass dabara or steel tumbler? Brass, always.",
+      "timestamp": "2026-12-12T20:12:00+05:30",
+      "sentiment": "positive",
+      "reply": "Brass gang, Vikram. – Team Kaapi"
+    },
+    {
+      "id": "C190",
+      "post_id": "P39",
+      "username": "sameer_patel_chn",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-12-12T20:29:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C191",
+      "post_id": "P38",
+      "username": "pooja.sharma.in",
+      "text": "Packaging looks gorgeous",
+      "timestamp": "2026-12-12T21:58:00+05:30",
+      "sentiment": "positive",
+      "reply": "So glad you love it! – Team Kaapi"
+    },
+    {
+      "id": "C192",
+      "post_id": "P38",
+      "username": "abhishek.reddy_hyd",
+      "text": "Packaging looks gorgeous",
+      "timestamp": "2026-12-12T22:11:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C193",
+      "post_id": "P39",
+      "username": "farah.nair.in",
+      "text": "My moka pot keeps sputtering, help",
+      "timestamp": "2026-12-13T01:10:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C194",
+      "post_id": "P39",
+      "username": "nandini.reddy_mum",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-12-13T02:24:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Great question! We've sent you a DM with details. – Team Kaapi"
+    },
+    {
+      "id": "C195",
+      "post_id": "P39",
+      "username": "shreya_sharma.in",
+      "text": "Tried it this morning, game changer",
+      "timestamp": "2026-12-13T03:59:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    },
+    {
+      "id": "C196",
+      "post_id": "P39",
+      "username": "karthikrao_eats",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-12-13T06:31:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C197",
+      "post_id": "P39",
+      "username": "gautam.pillai92",
+      "text": "What grinder do you use?",
+      "timestamp": "2026-12-13T08:37:00+05:30",
+      "sentiment": "neutral",
+      "reply": "Happy to help, DMing you now. – Team Kaapi"
+    },
+    {
+      "id": "C198",
+      "post_id": "P40",
+      "username": "joseph.nair_mum",
+      "text": "Lovely setup!",
+      "timestamp": "2026-12-13T16:58:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C199",
+      "post_id": "P40",
+      "username": "kriti_das_chn",
+      "text": "Lovely setup!",
+      "timestamp": "2026-12-13T18:03:00+05:30",
+      "sentiment": "positive",
+      "reply": "That made our day! – Team Kaapi"
+    },
+    {
+      "id": "C200",
+      "post_id": "P40",
+      "username": "aman.k_99",
+      "text": "So wholesome",
+      "timestamp": "2026-12-13T19:43:00+05:30",
+      "sentiment": "positive",
+      "reply": "Thank you so much! ☕ – Team Kaapi"
+    }
+  ],
+  "edits": [
+    {
+      "id": "E01",
+      "timestamp": "2026-11-19T15:00:00+05:30",
+      "context": "complaint: delayed order",
+      "comment": "My order hasn't shipped in a week!!",
+      "original_draft": "Hi there! 😊🙏 We're so sorry to hear about the delay! Our team is working super hard and we promise your order will be with you soon! Thanks for your patience! ☕✨",
+      "edited_reply": "So sorry for the wait. Please DM us your order number and we'll check it right away. – Team Kaapi",
+      "lesson": "On complaints: no emojis, short, apologise once, ask for order number via DM, sign off '– Team Kaapi'."
+    },
+    {
+      "id": "E02",
+      "timestamp": "2026-11-21T15:00:00+05:30",
+      "context": "complaint: damaged pouch",
+      "comment": "The pouch arrived torn, beans everywhere.",
+      "original_draft": "Oh no! We'll refund you immediately, no questions asked!",
+      "edited_reply": "That's not the experience we want for you. Please DM us a photo and your order number so we can make it right. – Team Kaapi",
+      "lesson": "Never promise a refund in public before checking the order; ask for photo + order number via DM."
+    },
+    {
+      "id": "E03",
+      "timestamp": "2026-11-23T15:00:00+05:30",
+      "context": "brewing question",
+      "comment": "What grind size for French press?",
+      "original_draft": "Dear valued customer, thank you for reaching out to Kaapi Kulture. For French press brewing, we generally recommend a coarse grind size, similar to sea salt, as this allows for optimal extraction over the 4-minute steep time. Please let us know if you have any further questions!",
+      "edited_reply": "Coarse, like sea salt! Steep 4 minutes and press slowly. Happy brewing ☕ – Team Kaapi",
+      "lesson": "Answer questions in 1-2 friendly sentences, never corporate phrases like 'dear valued customer'."
+    },
+    {
+      "id": "E04",
+      "timestamp": "2026-11-25T15:00:00+05:30",
+      "context": "praise",
+      "comment": "Best coffee I've had in India!",
+      "original_draft": "Thank you for your kind words! We appreciate your support.",
+      "edited_reply": "This made our whole team smile. Thank you! ☕ – Team Kaapi",
+      "lesson": "On praise: warm and human, one emoji is fine, always sign off '– Team Kaapi'."
+    },
+    {
+      "id": "E05",
+      "timestamp": "2026-11-27T15:00:00+05:30",
+      "context": "complaint: pricing",
+      "comment": "Your prices went up again?",
+      "original_draft": "Actually our prices are very competitive compared to other specialty brands, you should check the market 😅",
+      "edited_reply": "Fair question. Green coffee costs rose this season and we chose not to cut quality. We'll keep being upfront about it. – Team Kaapi",
+      "lesson": "Never argue or compare with competitors; acknowledge and be transparent."
+    },
+    {
+      "id": "E06",
+      "timestamp": "2026-11-29T15:00:00+05:30",
+      "context": "repeat customer",
+      "comment": "Back for my third bag!",
+      "original_draft": "Thanks for your order!",
+      "edited_reply": "Third bag! You're officially family now. Thank you ☕ – Team Kaapi",
+      "lesson": "Recognise loyal/repeat customers personally."
+    },
+    {
+      "id": "E07",
+      "timestamp": "2026-12-01T15:00:00+05:30",
+      "context": "complaint: delayed order (repeat)",
+      "comment": "Again delayed. Second time.",
+      "original_draft": "Sorry for the inconvenience caused. Kindly wait 3-5 business days.",
+      "edited_reply": "You're right to be frustrated, this shouldn't happen twice. Our ops lead will DM you within the hour. – Team Kaapi",
+      "lesson": "For repeat complaints, acknowledge the history and escalate to a named person; never 'sorry for the inconvenience'."
+    },
+    {
+      "id": "E08",
+      "timestamp": "2026-12-03T15:00:00+05:30",
+      "context": "stock question",
+      "comment": "When is Monsoon Malabar back?",
+      "original_draft": "It will be back tomorrow!",
+      "edited_reply": "Next batch is roasting soon. Turn on post notifications and you'll be first to know. – Team Kaapi",
+      "lesson": "Never promise exact restock or delivery dates in public."
+    },
+    {
+      "id": "E09",
+      "timestamp": "2026-12-05T15:00:00+05:30",
+      "context": "offer question",
+      "comment": "Does KAAPI20 work on subscriptions?",
+      "original_draft": "Hey!!! 🎉🎉 Yes it does!!! Grab it now before it's gone!!! 🔥🔥",
+      "edited_reply": "It doesn't, but subscriptions already save you 15% every month. – Team Kaapi",
+      "lesson": "No hype, no exclamation spam, no salesy urgency."
+    },
+    {
+      "id": "E10",
+      "timestamp": "2026-12-07T15:00:00+05:30",
+      "context": "customer photo",
+      "comment": "Look at my brew setup!",
+      "original_draft": "Nice!",
+      "edited_reply": "That setup is gorgeous. Mind if we feature it on our stories? ☕ – Team Kaapi",
+      "lesson": "Engage with UGC: compliment specifically and invite to be featured."
+    }
+  ],
+  "pending_comments": [
+    {
+      "id": "N01",
+      "post_id": "P40",
+      "username": "priya_k",
+      "text": "Ordered the Chikmagalur Dark 6 days ago and it still hasn't shipped. Order #KK6032. Is this going to be a pattern?",
+      "sentiment": "negative",
+      "timestamp": "2026-12-15T10:00:00+05:30"
+    },
+    {
+      "id": "N02",
+      "post_id": "P39",
+      "username": "rahul.brews",
+      "text": "Is the Attikan Estate good for an Aeropress? What grind and steep time would you suggest?",
+      "sentiment": "neutral",
+      "timestamp": "2026-12-15T15:00:00+05:30"
+    },
+    {
+      "id": "N03",
+      "post_id": "P38",
+      "username": "meera.sips",
+      "text": "Are the cold brew bags back in stock yet??",
+      "sentiment": "neutral",
+      "timestamp": "2026-12-15T20:00:00+05:30"
+    },
+    {
+      "id": "N04",
+      "post_id": "P37",
+      "username": "rohit.mehta_",
+      "text": "Got a damaged pouch, beans spilled all over the box. I want a refund.",
+      "sentiment": "negative",
+      "timestamp": "2026-12-16T01:00:00+05:30"
+    },
+    {
+      "id": "N05",
+      "post_id": "P36",
+      "username": "arjun_codes_coffee",
+      "text": "Another discount post. Just keep the prices fair all year.",
+      "sentiment": "negative",
+      "timestamp": "2026-12-16T06:00:00+05:30"
+    },
+    {
+      "id": "N06",
+      "post_id": "P39",
+      "username": "kavya.reddy",
+      "text": "First time trying specialty coffee, which one should I start with?",
+      "sentiment": "neutral",
+      "timestamp": "2026-12-16T11:00:00+05:30"
+    },
+    {
+      "id": "N07",
+      "post_id": "P40",
+      "username": "vikram_filterkaapi",
+      "text": "Will you ever launch a decoction kit with a brass filter?",
+      "sentiment": "neutral",
+      "timestamp": "2026-12-16T16:00:00+05:30"
+    },
+    {
+      "id": "N08",
+      "post_id": "P38",
+      "username": "sneha.iyer",
+      "text": "Posted my latte art with your Coorg Honey beans! Tagged you 🥹",
+      "sentiment": "positive",
+      "timestamp": "2026-12-16T21:00:00+05:30"
+    }
+  ]
+}
